@@ -167,4 +167,54 @@ const styles = StyleSheet.create({
     fontSize: 15,
     color: "#111827",
   },
+
+  botaoSalvar: { 
+    backgroundColor: "#B45309", 
+    borderRadius: 12, 
+    paddingVertical: 14, 
+    alignItems: "center", 
+    marginTop: 4,
+  },
+
+   textoBotaoSalvar: {
+    color: "#FFFDF9",
+    fontSize: 16,
+    fontWeight: "bold",
+  },
+
+  acoes: {
+    flexDirection: "row",
+    gap: 10,
+    marginTop: 8,
+  },
+
+  botaoEditar: {
+    flex: 1,
+    backgroundColor: "#FEF3C7",
+    borderWidth: 1,
+    borderColor: "#D97706",
+    borderRadius: 8,
+    paddingVertical: 8,
+    alignItems: "center",
+  },
+
+  textoBotaoEditar: {
+    color: "#B45309",
+    fontWeight: "600",
+  },
+
+  botaoExcluir: {
+    flex: 1,
+    backgroundColor: "#FEE2E2",
+    borderWidth: 1,
+    borderColor: "#DC2626",
+    borderRadius: 8,
+    paddingVertical: 8,
+    alignItems: "center",
+  },
+
+  textoBotaoExcluir: {
+    color: "#B91C1C",
+    fontWeight: "600",
+  },
 });
