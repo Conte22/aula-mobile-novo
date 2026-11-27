@@ -9,15 +9,16 @@ export default function Inicio() {
 
       <View style={styles.cabecalho}>
         <View style={styles.avatar} />
+        <Text style={styles.avatarEmoji}>🤠</Text>
         <View>
-          <Text style={styles.saudacao}>Olá, Explorador</Text>
-          <Text style={styles.subtitulo}>Descubra criaturas fantásticas</Text>
+          <Text style={styles.saudacao}>Olá, Explorador 🎒</Text>
+          <Text style={styles.subtitulo}>Descubra criaturas fantásticas👣</Text>
         </View>
       </View>
 
       <View style={styles.cartao}>
-        <Text style={styles.cartaoTitulo}>Meu Bestiário</Text>
-        <Text style={styles.detalhe}>Cadastre e descubra criaturas</Text>
+        <Text style={styles.cartaoTitulo}>Meu Bestiário🎒</Text>
+        <Text style={styles.detalhe}>Cadastre e descubra criaturas👹</Text>
         <Link href="/bestiario" style={styles.link}>
           Explorar criaturas →
         </Link>
@@ -48,7 +49,17 @@ const styles = StyleSheet.create({
     backgroundColor: "#292524",
     borderWidth: 2,
     borderColor: "#D97706",
+    alignItems: "center",
+    justifyContent: "center",
+    overflow: "hidden",
   },
+
+   avatarEmoji: {
+    fontSize: 38,
+    lineHeight: 42,
+    textAlign: "center",
+    includeFontPadding: false,
+   },
 
   saudacao: {
     fontSize: 22,
