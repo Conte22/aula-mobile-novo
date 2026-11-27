@@ -8,8 +8,9 @@ export default function Inicio() {
       <Stack.Screen options={{ title: "Bestiário de Criaturas" }} />
 
       <View style={styles.cabecalho}>
-        <View style={styles.avatar} />
-        <Text style={styles.avatarEmoji}>🤠</Text>
+        <View style={styles.avatar}>
+          <Text style={styles.avatarEmoji}>🤠</Text>
+        </View>
         <View>
           <Text style={styles.saudacao}>Olá, Explorador 🎒</Text>
           <Text style={styles.subtitulo}>Descubra criaturas fantásticas👣</Text>
@@ -54,12 +55,12 @@ const styles = StyleSheet.create({
     overflow: "hidden",
   },
 
-   avatarEmoji: {
-    fontSize: 38,
-    lineHeight: 42,
+  avatarEmoji: {
+    fontSize: 34,
     textAlign: "center",
     includeFontPadding: false,
-   },
+    textAlignVertical: "center",
+  },
 
   saudacao: {
     fontSize: 22,
@@ -72,6 +73,7 @@ const styles = StyleSheet.create({
     color: "#57534E",
     marginTop: 2,
   },
+
   cartao: {
     backgroundColor: "#F3EDE0",
     borderRadius: 12,
