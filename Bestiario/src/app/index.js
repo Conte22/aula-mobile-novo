@@ -29,7 +29,7 @@ export default function Inicio() {
 const styles = StyleSheet.create({
   tela: {
     flex: 1,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: "#FBF8F1",
     paddingHorizontal: 16,
     paddingTop: 16,
   },
@@ -45,27 +45,30 @@ const styles = StyleSheet.create({
     width: 56,
     height: 56,
     borderRadius: 28,
-    backgroundColor: "#D9DDE3",
+    backgroundColor: "#292524",
+    borderWidth: 2,
+    borderColor: "#D97706",
   },
 
   saudacao: {
     fontSize: 22,
     fontWeight: "bold",
-    color: "#111827",
+    color: "#292524",
   },
 
   subtitulo: {
     fontSize: 14,
-    color: "#6B7280",
+    color: "#57534E",
     marginTop: 2,
   },
-
   cartao: {
-    backgroundColor: "#F1F3F6",
+    backgroundColor: "#F3EDE0",
     borderRadius: 12,
     padding: 16,
     marginBottom: 12,
     gap: 6,
+    borderWidth: 1,
+    borderColor: "#D6C7B2",
   },
 
   cartaoTitulo: {
