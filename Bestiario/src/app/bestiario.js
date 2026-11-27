@@ -91,6 +91,7 @@ export default function Bestiario() {
         value={nomeCriatura}
         onChangeText={setNomeCriatura}
         placeholder="Nome da criatura"
+        placeholderTextColor="#78716C"
       />
       <TextInput
         style={styles.campo}
@@ -98,18 +99,21 @@ export default function Bestiario() {
         onChangeText={setPerigoCriatura}
         keyboardType="numeric"
         placeholder="Perigo de 1 a 5"
+        placeholderTextColor="#78716C"
       />
       <TextInput
         style={styles.campo}
         value={habitatCriatura}
         onChangeText={setHabitatCriatura}
         placeholder="Habitat da criatura"
+        placeholderTextColor="#78716C"
       />
       <TextInput
         style={styles.campo}
         value={poderCriatura}
         onChangeText={setPoderCriatura}
         placeholder="Poder especial (opcional)"
+        placeholderTextColor="#78716C"
       />
 
       <Button title="Salvar criatura" onPress={salvarCriatura} />
