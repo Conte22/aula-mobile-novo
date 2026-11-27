@@ -134,18 +134,19 @@ export default function Bestiario() {
 const styles = StyleSheet.create({
   tela: {
     flex: 1,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: "#FBF8F1",
     paddingHorizontal: 16,
     paddingTop: 16,
   },
 
   campo: {
     borderWidth: 1,
-    borderColor: "#D9DDE3",
+    borderColor: "#D6C7B2",
+    backgroundColor: "#FFFDF9",
     borderRadius: 12,
     padding: 12,
     fontSize: 16,
-    color: "#111827",
+    color: "#292524",
     marginBottom: 12,
   },
 
