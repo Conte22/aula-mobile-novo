@@ -74,18 +74,18 @@ const styles = StyleSheet.create({
   cartaoTitulo: {
     fontSize: 16,
     fontWeight: "600",
-    color: "#111827",
+    color: "#292524",
   },
 
   detalhe: {
     fontSize: 14,
-    color: "#374151",
+    color: "#57534E",
   },
 
   link: {
     fontSize: 15,
     fontWeight: "600",
-    color: "#2354D6",
+    color: "#B45309",
     marginTop: 4,
   },
 });
