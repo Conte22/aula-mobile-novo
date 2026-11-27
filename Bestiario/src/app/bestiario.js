@@ -12,7 +12,7 @@ import {
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Link, Stack } from "expo-router";
 
-const API_URL = "https://6afda3422a9c141d36b8ca94.mockapi.io/criaturas";
+const API_URL = "https://mockapi.io";
 
 export default function Bestiario() {
   const [criaturas, setCriaturas] = useState([]);
@@ -116,7 +116,7 @@ export default function Bestiario() {
         placeholderTextColor="#78716C"
       />
 
-      <Button title="Salvar criatura" onPress={salvarCriatura} />
+      <Button title="Salvar criatura" color="#9A5B25" onPress={salvarCriatura} />
 
       <FlatList
         style={styles.lista}
@@ -126,8 +126,8 @@ export default function Bestiario() {
             <Text style={styles.item}>
               {item.id} - {item.nome} - {item.habitat} - Perigo: {item.perigo}
             </Text>
-            <Button title="Excluir" onPress={() => excluir(item.id)} />
-            <Button title="Editar" onPress={() => editar(item)} />
+            <Button title="Excluir" color="#8C3B34" onPress={() => excluir(item.id)} />
+            <Button title="Editar" color="#7C4A21" onPress={() => editar(item)} />
           </View>
         )}
       />
@@ -166,55 +166,5 @@ const styles = StyleSheet.create({
     marginBottom: 8,
     fontSize: 15,
     color: "#111827",
-  },
-
-  botaoSalvar: { 
-    backgroundColor: "#B45309", 
-    borderRadius: 12, 
-    paddingVertical: 14, 
-    alignItems: "center", 
-    marginTop: 4,
-  },
-
-   textoBotaoSalvar: {
-    color: "#FFFDF9",
-    fontSize: 16,
-    fontWeight: "bold",
-  },
-
-  acoes: {
-    flexDirection: "row",
-    gap: 10,
-    marginTop: 8,
-  },
-
-  botaoEditar: {
-    flex: 1,
-    backgroundColor: "#FEF3C7",
-    borderWidth: 1,
-    borderColor: "#D97706",
-    borderRadius: 8,
-    paddingVertical: 8,
-    alignItems: "center",
-  },
-
-  textoBotaoEditar: {
-    color: "#B45309",
-    fontWeight: "600",
-  },
-
-  botaoExcluir: {
-    flex: 1,
-    backgroundColor: "#FEE2E2",
-    borderWidth: 1,
-    borderColor: "#DC2626",
-    borderRadius: 8,
-    paddingVertical: 8,
-    alignItems: "center",
-  },
-
-  textoBotaoExcluir: {
-    color: "#B91C1C",
-    fontWeight: "600",
   },
 });
