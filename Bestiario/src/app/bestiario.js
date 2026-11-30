@@ -12,8 +12,7 @@ import {
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Link, Stack } from "expo-router";
 
-const API_URL = "https://mockapi.io";
-
+const API_URL = "https://6afda3422a9c141d36b8ca94.mockapi.io/criaturas";
 export default function Bestiario() {
   const [criaturas, setCriaturas] = useState([]);
   const [nomeCriatura, setNomeCriatura] = useState("");
